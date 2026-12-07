@@ -1,0 +1,10 @@
+{
+  "name": "Hakka-Spark 客語微光",
+  "short_name": "客語微光",
+  "description": "每天一點點，讓客語自然走進生活。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#236657"
+}
